@@ -22,3 +22,7 @@ The tests use Python's built-in `unittest` module:
 ```text
 python -m unittest -v
 ```
+
+---
+
+Made by **Wageesha Tripathi** · [LinkedIn](https://www.linkedin.com/in/wst2002/) · [Email](mailto:tripathiwageesha2002@gmail.com) · [GitHub](https://github.com/WST2002)
