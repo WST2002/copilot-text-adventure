@@ -1,0 +1,8 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
+  "customizations": {
+    "vscode": {
+      "extensions": ["GitHub.copilot", "GitHub.copilot-chat", "ms-python.python"]
+    }
+  }
+}
